@@ -1,15 +1,37 @@
 
-// KASHISH MOVIES
-
 document.addEventListener("DOMContentLoaded", () => {
-  console.log("Kashish Movies website loaded successfully!");
 
-  const links = document.querySelectorAll("nav a");
+  // Smooth navigation
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener("click", event => {
+      const target = document.querySelector(link.getAttribute("href"));
 
-  links.forEach(link => {
-    link.addEventListener("click", () => {
-      console.log("Navigation:", link.textContent);
+      if (target) {
+        event.preventDefault();
+        target.scrollIntoView({
+          behavior: "smooth"
+        });
+      }
     });
   });
-});
 
+  // Reveal sections while scrolling
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+      }
+    });
+  }, {
+    threshold: 0.15
+  });
+
+  document.querySelectorAll(
+    ".intro, .portfolio, .services, .contact"
+  ).forEach(section => {
+    section.classList.add("reveal");
+    observer.observe(section);
+  });
+
+  console.log("KASHISH MOVIES loaded successfully!");
+});
