@@ -35,3 +35,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
   console.log("KASHISH MOVIES loaded successfully!");
 });
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity .9s ease, transform .9s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
