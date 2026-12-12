@@ -430,3 +430,55 @@ footer p {
   }
 }
 
+/* PREMIUM PAGE TRANSITIONS */
+
+body {
+  animation: pageAppear 0.8s ease;
+}
+
+@keyframes pageAppear {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* GOLD NAVIGATION EFFECT */
+
+nav a {
+  position: relative;
+  padding-bottom: 7px;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1px;
+  background: #c6a66b;
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* GOLD BUTTON EFFECT */
+
+.gold-button {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.gold-button:hover {
+  letter-spacing: 4px;
+  box-shadow: 0 0 20px #c6a66b30;
+}
+
