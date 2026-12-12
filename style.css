@@ -331,3 +331,43 @@ footer p {
   }
 }
 
+/* GALLERY PAGE PREMIUM STYLING */
+
+.portfolio h2 {
+  color: #f5f0e8;
+}
+
+.coming-soon h3 {
+  color: #f5f0e8;
+}
+
+.coming-soon p {
+  color: #c6a66b;
+}
+
+.coming-soon a {
+  color: #ffffff;
+}
+
+.coming-soon .gold-button {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.coming-soon .gold-button:hover {
+  color: #090909;
+}
+
+.navbar a {
+  text-decoration: none;
+}
+
+.navbar nav a {
+  color: #ddd;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.navbar nav a:hover {
+  color: #c6a66b;
+}
+
