@@ -482,3 +482,42 @@ nav a:hover::after {
   box-shadow: 0 0 20px #c6a66b30;
 }
 
+/* PREMIUM FOOTER */
+
+footer {
+  background: #080808;
+  padding: 65px 20px;
+}
+
+footer h3 {
+  color: #c6a66b;
+  font-size: 32px;
+  letter-spacing: 7px;
+}
+
+footer p {
+  line-height: 2;
+}
+
+/* SERVICE CARD ANIMATION */
+
+.service-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #c6a66b;
+  transition: width .4s ease;
+}
+
+.service-card:hover::before {
+  width: 100%;
+}
+
