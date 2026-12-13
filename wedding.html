@@ -11,6 +11,8 @@
 <link rel="stylesheet" href="style.css">
 
 <style>
+
+<style>
 .wedding-hero {
   min-height: 75vh;
   display: flex;
@@ -33,19 +35,21 @@
 .wedding-hero .subtitle {
   color: #aaa;
   font-size: 11px;
-  letter-spacing: 4px;
-  margin-top: 25px;
+  letter-spacing: 5px;
+  margin-top: 30px;
 }
 
 .wedding-content {
-  padding: 90px 20px;
+  padding: 110px 20px;
   text-align: center;
   background: #111;
 }
 
 .wedding-content h2 {
-  font: 400 45px 'Cormorant Garamond';
-  margin-bottom: 20px;
+  font: 400 clamp(42px, 6vw, 66px) 'Cormorant Garamond';
+  line-height: 1.3;
+  letter-spacing: 1px;
+  margin: 45px 0;
 }
 
 .wedding-content h2 span {
@@ -53,40 +57,58 @@
   font-style: italic;
 }
 
-.wedding-content p {
+.wedding-content > p:not(.eyebrow) {
   max-width: 550px;
-  margin: 15px auto;
+  margin: 35px auto;
   color: #aaa;
+  font-family: 'Montserrat', sans-serif;
   font-size: 13px;
-  line-height: 2.2;
+  font-weight: 300;
+  line-height: 2.8;
+  letter-spacing: 1.2px;
 }
 
 .gold-divider {
   width: 65px;
   height: 1px;
   background: #c6a56b;
-  margin: 35px auto;
+  margin: 55px auto;
 }
 
 .wedding-note {
-  border: 1px solid #ffffff20;
-  max-width: 600px;
-  margin: 45px auto 0;
-  padding: 45px 25px;
+  max-width: 650px;
+  margin: 85px auto 0;
+  padding: 75px 30px;
+  border: 1px solid #c6a56b55;
 }
 
 .wedding-note h3 {
-  font: 400 30px 'Cormorant Garamond';
-  margin-bottom: 15px;
+  font: 400 clamp(32px, 5vw, 48px) 'Cormorant Garamond';
+  line-height: 1.5;
+  letter-spacing: 1px;
+  margin: 35px 0;
 }
 
-.wedding-note p {
+.wedding-note p:not(.eyebrow) {
+  color: #aaa;
   font-size: 11px;
+  line-height: 2.8;
+  letter-spacing: 1.5px;
+  margin: 30px auto 40px;
+}
+
+.wedding-note .eyebrow {
+  letter-spacing: 5px;
+  margin-bottom: 25px;
 }
 
 @media(max-width: 600px) {
-  .wedding-content h2 {
-    font-size: 36px;
+  .wedding-content {
+    padding: 80px 20px;
+  }
+
+  .wedding-note {
+    padding: 50px 20px;
   }
 }
 </style>
@@ -120,16 +142,13 @@
 </section>
 
 <section class="wedding-content">
-
   <p class="eyebrow">THE ART OF STORYTELLING</p>
 
   <h2>Every Wedding Has<br><span>A Beautiful Story.</span></h2>
 
   <p>
-    Every celebration is filled with emotions,
-    meaningful traditions and unforgettable moments.
-    We preserve these memories through timeless
-    photography and cinematic films.
+    Beautiful celebrations, genuine emotions
+    and unforgettable memories.
   </p>
 
   <div class="gold-divider"></div>
@@ -138,15 +157,12 @@
     <p class="eyebrow">THE WEDDING COLLECTION</p>
     <h3>Our Collection Is Coming Soon.</h3>
     <p>
-      Our original wedding photographs and films
-      will be showcased here soon.
+      OUR WEDDING PHOTOS & FILMS WILL BE AVAILABLE HERE SOON.
     </p>
-    <br>
     <a href="index.html#contact" class="gold-button">
       MAKE AN ENQUIRY
     </a>
   </div>
-
 </section>
 
 </main>
