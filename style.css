@@ -349,3 +349,23 @@ footer p {
     padding: 85px 7%;
   }
 }
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 35px;
+}
+
+.contact-buttons .gold-button {
+  min-width: 220px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.contact-buttons .gold-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(198, 165, 107, 0.2);
+}
